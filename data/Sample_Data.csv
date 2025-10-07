@@ -1,0 +1,30 @@
+Date,Amount,Type,Merchant,Category
+2025-01-03,154.75,Debit,Amazon,Shopping
+2025-01-04,2000.00,Credit,Salary,Income
+2025-01-05,85.50,Debit,Starbucks,Food
+2025-01-06,350.00,Debit,Uber,Transport
+2025-01-06,120.00,Debit,Swiggy,Food
+2025-01-07,210.00,Debit,Flipkart,Shopping
+2025-01-08,150.00,Debit,BigBasket,Groceries
+2025-01-09,300.00,Debit,Petrol Pump,Fuel
+2025-01-10,200.00,Debit,Netflix,Entertainment
+2025-01-11,2000.00,Credit,Freelance,Income
+2025-01-12,450.00,Debit,Dominos,Food
+2025-01-13,125.00,Debit,Spotify,Entertainment
+2025-01-14,175.00,Debit,Zomato,Food
+2025-01-15,600.00,Debit,Indigo,Travel
+2025-01-16,2000.00,Credit,Salary,Income
+2025-01-17,220.00,Debit,Amazon,Shopping
+2025-01-18,85.00,Debit,Starbucks,Food
+2025-01-19,150.00,Debit,BigBasket,Groceries
+2025-01-20,400.00,Debit,Uber,Transport
+2025-01-21,130.00,Debit,Hotstar,Entertainment
+2025-01-22,220.00,Debit,Flipkart,Shopping
+2025-01-23,600.00,Debit,Zomato,Food
+2025-01-24,240.00,Debit,Petrol Pump,Fuel
+2025-01-25,2000.00,Credit,Freelance,Income
+2025-01-26,75.00,Debit,Starbucks,Food
+2025-01-27,180.00,Debit,Swiggy,Food
+2025-01-28,130.00,Debit,Spotify,Entertainment
+2025-01-29,175.00,Debit,Flipkart,Shopping
+2025-01-30,200.00,Debit,Netflix,Entertainment

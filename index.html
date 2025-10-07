@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <section id="uploadSection">
+            <label for="csvUpload" id="uploadLabel">
+                Upload your CSV file
+            </label>
+            <input type="file" id="csvUpload" accept=".csv" />
+        </section>
+
+        <!-- <div id="barChart"></div> -->
+
+        <!-- COntrols section -->
+        <section id="controlsSection">
+            <h3>Sort and Filter Transactions</h3>
+
+            <div class="controlGroup">
+                <label for="sortColumn">Sort by:</label>
+                <select id="sortColumn">
+                    <option value="Date">Date</option>
+                    <option value="Amount">Amount</option>
+                    <option value="Type">Type</option>
+                    <option value="Merchant">Merchant</option>
+                    <option value="Category">Category</option>
+                </select>
+                <button id="sortAsc" class="button">Ascending</button>
+                <button id="sortDesc" class="button">Descending</button>
+            </div>
+            <div class="controlGroup">
+                <label for="filterType">Filter by type:</label>
+                <select id="filterType">
+                    <option value="">All</option>
+                    <option value="Credit">Credit</option>
+                    <option value="Debit">Debit</option>
+                </select>
+
+                <label for="filterCategory">Filter by Category:</label>
+                <select id="filterCategory">
+                    <option value="">All</option>
+                    <!-- Categories will populate dynamically -->
+                </select>
+            </div>
+        </section>
+
+
+        <section id="tableSection">
+            <h2>Transaction Data</h2>
+            <table id="transactionTable">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Amount</th>
+                        <th>Type</th>
+                        <th>Merchant</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <!-- Charts section -->
+         <section id="chartsSection">
+            <h2>Visualizations</h2>
+            <div id="lineChart"></div>
+            <div id="pieChart"></div>
+            <div id="donutChart"></div>
+            <div id="barChart"></div>
+        </section>
+    </main>
+</body>
+</html>
